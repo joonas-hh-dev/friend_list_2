@@ -29,12 +29,12 @@ public class FriendController {
         return "friends";
     }
 
-    @GetMapping("/add")
+    /* @GetMapping("/add")
     public String showAddFriendForm() {
         return "add";
-    }
+    } */
 
-    @PostMapping("/add")
+    @PostMapping("/friends")
     public String addFriend(
 
         @RequestParam String firstName,
@@ -43,4 +43,5 @@ public class FriendController {
              friends.add(friend);
             return "redirect:/friends";
         }
+        
 }
